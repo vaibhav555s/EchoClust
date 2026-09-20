@@ -7,6 +7,8 @@ from sklearn.decomposition import PCA
 from sklearn.metrics import silhouette_score
 import warnings
 
+import utils.transport
+import utils.session
 # Suppress warnings from librosa and scikit-learn for clean JSON stdout
 warnings.filterwarnings('ignore')
 
